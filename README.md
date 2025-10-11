@@ -1,5 +1,8 @@
 ------week1
 ------签到题；
+
+
+
 #include <stdio.h>
 int main()
 {
@@ -8,8 +11,6 @@ int main()
 	printf("是：请扣1\n");
 	scanf_s("%d", &input);
 	if (input == 1)
-
-
 	{
 		printf("YES");
 	}
@@ -18,9 +19,13 @@ int main()
 		printf("NO");
 	}
 	return 0;
-
 }
+
+
 -----HEELO WORLD
+
+
+
 #include <stdio.h>
 int main()
 {
@@ -33,7 +38,6 @@ int main()
 		{
 			break;
 		}
-
 		else if (input == 0)
 		{
 			printf("helloworld\n");
@@ -42,7 +46,7 @@ int main()
 		{
 			printf("HELLOWORLD\n");
 		}
-		
+	
 	}
 	return 0;
 }
