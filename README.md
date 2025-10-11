@@ -1,5 +1,7 @@
 ------week1
 ------签到题；
+
+ 
  #include <stdio.h>
 int main()
 {
@@ -51,5 +53,31 @@ int main()
 --------
 ----week 2
 ----GPIO缺省配置
+#include<stdio.h>
+enum GPIO_Speed_type {
+	GPIO_Speed_2MHz,
+	GPIO_Speed_5MHz,
+	GPIO_Speed_10MHz,
+};
+typedef struct {
+	GPIO_Speed_type GPIO_Speed;
+}A;
 
+void GPIO_StructureInit(A* GPIO_Speed_Initspeed)
+{
+	GPIO_Speed_Initspeed->GPIO_Speed = GPIO_Speed_2MHz;
+}
+
+
+
+int main()
+{
+
+	A GPIO_Speed_Initspeed;
+	GPIO_StructureInit(&GPIO_Speed_Initspeed);
+
+
+	printf("%d", GPIO_Speed_Initspeed.GPIO_Speed);
+	return 0;
+}
 
