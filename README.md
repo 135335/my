@@ -1,9 +1,6 @@
 ------week1
 ------签到题；
-
-
-
-#include <stdio.h>
+ #include <stdio.h>
 int main()
 {
 	int input=0;
