@@ -2,7 +2,7 @@
 ------签到题；
 
  
- #include <stdio.h>
+```c #include <stdio.h>
 int main()
 {
 	int input=0;
@@ -53,7 +53,7 @@ int main()
 --------
 ----week 2
 ----GPIO缺省配置
-#include<stdio.h>
+```c#include<stdio.h>
 enum GPIO_Speed_type {
 	GPIO_Speed_2MHz,
 	GPIO_Speed_5MHz,
