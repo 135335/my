@@ -80,4 +80,86 @@ int main()
 	printf("%d", GPIO_Speed_Initspeed.GPIO_Speed);
 	return 0;
 }
+-----模拟iic通信
+---<RM.h>
+#include <stdio.h>
+int SDA;
+int SCL;
+void SDA_High()
+{
+	int SDA = 1;
+}
+void SDA_Low()
+{
+	int SDA = 0;
+}
+void SCL_High()
+{
+	int SCL = 1;
+}
+void SCL_Low()
+{
+	int SCL = 0;
+}
+int SDA_Read(int SDA)
+{
+	return SDA;
+-----Fuction.c
+#include"RM.h"
+#include<stdint.h>
+int signal;
+uint8_t dataaddress;
+ void Start()
+{
+	SDA_High();
+	SCL_High();
+	printf("开始");
+}
+ int Sendbyte(uint8_dataaddress)
+ {
+	 return dataaddress;
+ }
+ void ReceiveAck()
+ {
+	 SCL_Low();
+	 SDA_Low();
+	 printf("数据为%d\n 交换发送对象\n",&dataaddress);
+ }
+ void Stop()
+ {
+	 SCL_High();
+	 SDA_High();
+ }
+ void Senddata(uint8_t dataaddress)
+ {
+	 Start();
+	 Sendbyte(dataaddress);
+	 ReceiveAck();
+	 Stop();
+ }
+ int main()
+ {
+	 printf("主机发送信号输入1\n否则输入0\n");
+	 scanf_s("%d", &signal);
+	 while (1) {
+		 if (signal == 1)
+		 {
+			 printf("请输入数据");
+			 scanf_s("%d", &dataaddress);
+			 Senddata(dataaddress);
+			 break;
+		 }
+		 else if (signal == 0)
+		 {
+			 printf("无发送请求");
+			 break;
+		 }
+		 else
+		 {
+			 printf("输入错误，重新输入");
+			 break;
+		 }
+	 }
+	 return 0;
+ }
 
