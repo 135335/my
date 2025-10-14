@@ -1,0 +1,17 @@
+```c #include <stdio.h>
+int main()
+{
+	int input=0;
+	printf("诗人不？\n");
+	printf("是：请扣1\n");
+	scanf_s("%d", &input);
+	if (input == 1)
+	{
+		printf("YES");
+	}
+	else
+	{
+		printf("NO");
+	}
+	return 0;
+}
