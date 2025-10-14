@@ -15,3 +15,28 @@ int main()
 	}
 	return 0;
 }
+-----HEELO WORLD
+#include <stdio.h>
+int main()
+{
+	int input = 0;
+	while (1)
+	{
+		printf("请输入-1 0 1\n");
+		scanf_s("%d", &input);
+		if (input == -1)
+		{
+			break;
+		}
+		else if (input == 0)
+		{
+			printf("helloworld\n");
+		}
+		else if(input==1)
+		{
+			printf("HELLOWORLD\n");
+		}
+	
+	}
+	return 0;
+}
