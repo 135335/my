@@ -1,0 +1,5 @@
+../Core/Src/motor.c:10:7:__SetIn1PWM	16	static
+../Core/Src/motor.c:14:7:__SetIn2PWM	16	static
+../Core/Src/motor.c:19:6:motor_Init	8	static
+../Core/Src/motor.c:25:6:motor_Forward	16	static
+../Core/Src/motor.c:35:6:motor_Backward	16	static
